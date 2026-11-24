@@ -1,8 +1,11 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { Instagram, Twitter, Youtube, ShieldCheck } from "lucide-react";
 import logoIcon from "@/assets/secretpdf-icon.webp";
 
-export const Footer = () => (
+export const Footer = () => {
+  const { pathname } = useLocation();
+  const showPreferredSource = /^(\/$|\/(library|categories|category|product|bundles|about|pricing|blog|shop|privacy|terms|refund-policy)(\/|$))/.test(pathname);
+  return (
   <footer className="bg-primary text-primary-foreground mt-24">
     <div className="container py-16">
       <div className="grid md:grid-cols-4 gap-10">
@@ -74,5 +77,7 @@ export const Footer = () => (
         </p>
       </div>
     </div>
-  </footer>
-);
+  {showPreferredSource && (<div className="mt-3 pb-3 text-center"><a href="https://www.google.com/preferences/source?q=secretpdf.co" target="_blank" rel="noopener noreferrer" className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2" style={{display:"inline-flex",alignItems:"center",gap:7,boxSizing:"border-box",width:180,maxWidth:"100%",minHeight:44,padding:"5px 8px",border:"1px solid #555",borderRadius:7,backgroundColor:"#000",color:"#fff",fontFamily:"Arial, sans-serif",fontSize:11,fontWeight:500,lineHeight:1.22,textDecoration:"none",textAlign:"left"}}><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 48 48" style={{flexShrink:0,display:"block"}}><path fill="#4285F4" d="M43.61 24.46c0-1.36-.12-2.66-.35-3.92H24v7.42h11.01a9.41 9.41 0 0 1-4.08 6.17v5.14h6.61c3.87-3.57 6.07-8.83 6.07-14.81z"/><path fill="#34A853" d="M24 44c5.51 0 10.13-1.83 13.51-4.95l-6.61-5.14c-1.83 1.23-4.18 1.96-6.9 1.96-5.33 0-9.86-3.6-11.48-8.44H5.69v5.3A20 20 0 0 0 24 44z"/><path fill="#FBBC05" d="M12.52 27.43a12 12 0 0 1 0-6.86v-5.3H5.69a20 20 0 0 0 0 17.46l6.83-5.3z"/><path fill="#EA4335" d="M24 12.13c3 0 5.69 1.03 7.81 3.05l5.86-5.86C34.12 6.01 29.5 4 24 4A20 20 0 0 0 5.69 15.27l6.83 5.3C14.14 15.73 18.67 12.13 24 12.13z"/></svg><span style={{minWidth:0,overflowWrap:"anywhere"}}>Add as a preferred<br/>source on Google</span></a></div>)}
+</footer>
+  );
+};
