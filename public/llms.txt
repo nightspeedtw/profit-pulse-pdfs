@@ -6,9 +6,10 @@ Each purchase is a PDF file delivered as a download. The library is organised by
 
 ## Pages
 
-- [Home](https://secretpdf.co/): Overview of the library.
+- [Home](https://secretpdf.co/): Overview of the library and answers to common questions (download after payment, printing more than once, 30-day money-back guarantee).
 - [Library](https://secretpdf.co/library): All digital PDFs.
 - [Kids](https://secretpdf.co/kids): Coloring books and story books for children.
+- [Kids coloring books](https://secretpdf.co/kids/coloring-books): Printable coloring books for kids as PDF downloads, in 16, 24, 32 and 48-page editions; download once, print as many times as you want.
 - [Categories](https://secretpdf.co/categories): Browse the library by topic.
 - [Bundles](https://secretpdf.co/bundles): PDF bundles.
 - [Blog](https://secretpdf.co/blog): Articles and guides.
