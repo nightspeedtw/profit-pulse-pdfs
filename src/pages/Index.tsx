@@ -29,8 +29,8 @@ const Index = () => (
       </div>
       <ProductGrid
         limit={8}
-        emptyTitle="The library is loading"
-        emptyMessage="Add your first PDF in the chat — tell us the title, price, and category and we&apos;ll get it live."
+        emptyTitle="Best sellers are on their way"
+        emptyMessage="Browse the categories below to find a printable PDF for your topic."
       />
     </section>
 
