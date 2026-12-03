@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import heroImg from "@/assets/hero-printables-1024.webp";
 import heroImg640 from "@/assets/hero-printables-640.webp";
-import { ArrowRight, Download, Printer, Globe2 } from "lucide-react";
+import { ArrowRight, Download, Printer, RefreshCcw } from "lucide-react";
 
 export const Hero = () => (
   <section className="relative bg-background border-b-2 border-foreground overflow-hidden grain">
@@ -47,7 +47,7 @@ export const Hero = () => (
           {[
             { icon: Download, label: "Instant", sub: "Download" },
             { icon: Printer, label: "Print", sub: "Unlimited" },
-            { icon: Globe2, label: "Worldwide", sub: "Delivery" },
+            { icon: RefreshCcw, label: "30-day", sub: "Money-back" },
           ].map((it, i) => (
             <div key={i} className="border-2 border-foreground p-3 bg-background">
               <it.icon className="h-5 w-5 mb-1" strokeWidth={2.5} />
@@ -71,11 +71,6 @@ export const Hero = () => (
             alt="Stack of premium printable PDFs"
             className="w-full h-full object-cover"
           />
-          {/* Sticker */}
-          <div className="absolute top-6 right-6 h-24 w-24 bg-accent border-2 border-foreground rounded-full flex flex-col items-center justify-center font-display text-accent-foreground text-center leading-tight rotate-12 shadow-brutal-sm">
-            <span className="text-2xl">50%</span>
-            <span className="text-[10px] uppercase tracking-wider">Launch deal</span>
-          </div>
         </div>
 
       </div>
