@@ -15,10 +15,16 @@ const Index = () => (
     <section className="container py-20">
       <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
         <div>
-          <p className="font-mono uppercase tracking-widest text-xs mb-3">[ Trending ]</p>
+          {/* CRO 2026-12-12 (kpi-brain 1906): this grid uses list-storefront's default sort, which is
+              newest first (listed_at), not sales. "Trending / this week's best sellers" was a sales
+              claim the data does not back, so the heading now says what the grid really shows. */}
+          <p className="font-mono uppercase tracking-widest text-xs mb-3">[ New in the library ]</p>
           <h2 className="font-display text-4xl lg:text-5xl uppercase">
-            This week&apos;s <span className="underline-brutal">best sellers</span>.
+            Just <span className="underline-brutal">added</span>.
           </h2>
+          <p className="mt-3 text-muted-foreground max-w-xl">
+            The newest printable PDFs. Each card shows its price; you download right after payment.
+          </p>
         </div>
         <Link
           to="/library"
@@ -29,7 +35,7 @@ const Index = () => (
       </div>
       <ProductGrid
         limit={8}
-        emptyTitle="Best sellers are on their way"
+        emptyTitle="New PDFs are on their way"
         emptyMessage="Browse the categories below to find a printable PDF for your topic."
       />
     </section>
