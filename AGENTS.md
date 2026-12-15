@@ -59,7 +59,7 @@ canonical — do not author duplicates. Scoped AGENTS.md files live under
 - `royalty-ledger-auditor`
 - `seo-merchandising`
 
-## Google Rulebook — content and blog rule (owner 2026-12-15, every site)
+## Google Rulebook — every website change and all content (owner 2026-12-15, every site)
 Source: Ignite-roi/marketing-hub-creator `docs/claude-ops/google-rulebook.md` (Growth OS hard rule 14). It replaces the earlier "Content quality" rules and follows Google Search Central docs (https://developers.google.com/search/docs); when Google updates its docs, the rulebook is updated the same day and binds this repo too. Every blog writer, autopilot, task, admin editor and person adding or rewriting pages here follows it:
 - Read https://developers.google.com/search/updates first; follow Search Essentials, the spam policies and Google's people-first content guidance. Where this summary and Google's current docs disagree, Google wins.
 - A page exists only for a real audience need (Search Console queries, Business Profile searches, customer questions) that no page here already owns; otherwise improve the owning page. No near-duplicates, no series that only swap a name, city, business type or platform (scaled content / doorway abuse).
@@ -69,4 +69,5 @@ Source: Ignite-roi/marketing-hub-creator `docs/claude-ops/google-rulebook.md` (G
 - Never: keyword stuffing, hidden text/links, cloaking, sneaky redirects, link schemes (paid/partner links get `sponsored`/`nofollow`), scraping, thin affiliate pages, hosting third-party content to borrow rank, the Google Indexing API for normal pages.
 - At most 2 new posts/pages per rolling 7 days (all languages and writers together); 0 during a traffic drop, a 21-day review window, a site freeze or a core-update rollout. Generated or imported pages stay noindex until real unique content is added.
 - Quarterly and after any drop: posts with ~0 impressions in 90 days or duplicating an owner page are improved, merged into the owner (redirect + unpublish, backup first) or noindexed.
+- **Website changes too (owner 2026-12-15 09:35: "ใช้กฏนี้ ในการปรับเว็ปด้วย ไม่ใช่แค่บทความนะ"):** every change to this site (home, service, product, location and landing pages, templates, layout, CRO, speed, technical SEO, structured data, redirects) follows the rulebook's section 6: pages return 200 with indexable HTML (removed pages 404/410 or a permanent redirect, never a soft 404); one self-canonical URL per page, sitemap lists only canonical 200 URLs, no redirect chains; good Core Web Vitals, HTTPS, mobile, no intrusive interstitials; unique honest title/meta per page; structured data only for visible, true content (no fake ratings/reviews); no city/business-type doorway pages; no deceptive CRO (fake urgency, scarcity, counters, hidden costs, back-button hijacking); paid/affiliate links `sponsored`/`nofollow`.
 - These rules add to, and never loosen, this repo's own templates, facts files, locked layouts and tests.
