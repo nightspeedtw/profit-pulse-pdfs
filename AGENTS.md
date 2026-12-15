@@ -58,3 +58,15 @@ canonical — do not author duplicates. Scoped AGENTS.md files live under
 - `shopify-publisher`
 - `royalty-ledger-auditor`
 - `seo-merchandising`
+
+## Google Rulebook — content and blog rule (owner 2026-12-15, every site)
+Source: Ignite-roi/marketing-hub-creator `docs/claude-ops/google-rulebook.md` (Growth OS hard rule 14). It replaces the earlier "Content quality" rules and follows Google Search Central docs (https://developers.google.com/search/docs); when Google updates its docs, the rulebook is updated the same day and binds this repo too. Every blog writer, autopilot, task, admin editor and person adding or rewriting pages here follows it:
+- Read https://developers.google.com/search/updates first; follow Search Essentials, the spam policies and Google's people-first content guidance. Where this summary and Google's current docs disagree, Google wins.
+- A page exists only for a real audience need (Search Console queries, Business Profile searches, customer questions) that no page here already owns; otherwise improve the owning page. No near-duplicates, no series that only swap a name, city, business type or platform (scaled content / doorway abuse).
+- Every new or rewritten page adds something only this business has: a real photo of its work, a real price or size from this repo's data, a real step it performs, a real (anonymised) customer question, or its own numbers. None → do not publish.
+- Answer the query in the first 1–2 sentences; descriptive, non-exaggerated title; no filler, stock phrases, emoji headings or padding. Verified facts only. AI may help draft, but every section, title, meta description, structured data and alt text is fact-checked and reviewed; no one-shot AI posts.
+- Real bylines (a real person or the brand's editorial team); say how content was made where readers would wonder; change "updated" dates only for substantial changes.
+- Never: keyword stuffing, hidden text/links, cloaking, sneaky redirects, link schemes (paid/partner links get `sponsored`/`nofollow`), scraping, thin affiliate pages, hosting third-party content to borrow rank, the Google Indexing API for normal pages.
+- At most 2 new posts/pages per rolling 7 days (all languages and writers together); 0 during a traffic drop, a 21-day review window, a site freeze or a core-update rollout. Generated or imported pages stay noindex until real unique content is added.
+- Quarterly and after any drop: posts with ~0 impressions in 90 days or duplicating an owner page are improved, merged into the owner (redirect + unpublish, backup first) or noindexed.
+- These rules add to, and never loosen, this repo's own templates, facts files, locked layouts and tests.
