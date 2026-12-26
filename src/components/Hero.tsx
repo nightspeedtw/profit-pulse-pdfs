@@ -22,7 +22,7 @@ export const Hero = () => (
         </h1>
 
         <p className="text-lg lg:text-xl text-muted-foreground max-w-xl mb-8 leading-relaxed">
-          A library of expert PDFs. Download instantly,
+          Guides, planners, templates and coloring books as PDFs. Download instantly,
           print as many copies as you want, and put real knowledge in your hands.
         </p>
 

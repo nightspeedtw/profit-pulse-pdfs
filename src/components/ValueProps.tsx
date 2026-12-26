@@ -1,5 +1,9 @@
-import { Zap, Lock, RefreshCcw, Award } from "lucide-react";
+import { Zap, Lock, RefreshCcw, Library } from "lucide-react";
 
+// CRO 2026-12-26 (kpi-brain 1b4089ef, action 1906): the old tiles promised per-purchase fingerprinting
+// (no download function watermarks files) and "reviewed by topic specialists worldwide" (not backed by
+// any data here). Each tile now repeats a fact the site already states: Paddle checkout + refunds
+// (refund policy, FAQ), the 30-day window (refund policy) and the account library (prerendered home copy).
 const FEATURES = [
   {
     icon: Zap,
@@ -8,18 +12,18 @@ const FEATURES = [
   },
   {
     icon: Lock,
-    title: "Watermarked & secure",
-    body: "Each file is uniquely fingerprinted to your purchase for safe ownership.",
+    title: "Secure checkout",
+    body: "Paddle, our Merchant of Record, processes every payment and handles refunds.",
   },
   {
     icon: RefreshCcw,
     title: "30-day refund",
-    body: "Not what you expected? Get your money back, no questions asked.",
+    body: "Not what you expected? Request a full refund within 30 days of your order.",
   },
   {
-    icon: Award,
-    title: "Made by experts",
-    body: "Every printable is curated and reviewed by topic specialists worldwide.",
+    icon: Library,
+    title: "Download again later",
+    body: "Your purchases stay in your account library, so you can download them again any time.",
   },
 ];
 

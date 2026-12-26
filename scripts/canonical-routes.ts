@@ -68,7 +68,7 @@ export function homeBody(paths: string[], date: string): string {
 <h2>Why buy a PDF from SecretPDF</h2>
 <ul>
 <li><strong>Instant delivery.</strong> Download your PDF the second your payment clears. No waiting, no shipping.</li>
-<li><strong>Watermarked and secure.</strong> Each file is uniquely fingerprinted to your purchase for safe ownership.</li>
+<li><strong>Secure checkout.</strong> Paddle, our Merchant of Record, processes every payment and handles refunds.</li>
 <li><strong>30-day refund.</strong> Not what you expected? Read the <a href="/refund-policy">refund policy</a>.</li>
 <li><strong>Unlimited copies.</strong> Make as many copies of the file at home as you need.</li>
 <li><strong>Lifetime access.</strong> Your purchases stay in your account library, so you can download them again later.</li>
