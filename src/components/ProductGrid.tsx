@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { fetchStorefront, type StorefrontEbook } from "@/lib/storefront";
 import { ProductCard } from "./ProductCard";
-import { FileText, Loader2 } from "lucide-react";
+import { FileText, Loader2, RefreshCcw } from "lucide-react";
 
 interface ProductGridProps {
   category?: string;
@@ -16,11 +16,12 @@ export const ProductGrid = ({
   q,
   limit = 12,
   emptyTitle = "No products yet",
-  emptyMessage = "New PDFs drop every week. Check back soon.",
+  emptyMessage = "Nothing here yet. Browse the other categories or check back soon.",
 }: ProductGridProps) => {
   const [products, setProducts] = useState<StorefrontEbook[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     let cancelled = false;
@@ -33,7 +34,7 @@ export const ProductGrid = ({
     return () => {
       cancelled = true;
     };
-  }, [category, q, limit]);
+  }, [category, q, limit, attempt]);
 
   if (loading) {
     return (
@@ -43,9 +44,21 @@ export const ProductGrid = ({
     );
   }
   if (error) {
+    // Shoppers see a way forward, not a raw network error (the message stays for support in data-error).
     return (
-      <div className="py-12 border-2 border-destructive bg-destructive/10 p-6 text-center font-mono text-sm">
-        Could not load products: {error}
+      <div role="alert" data-error={error} className="py-12 border-2 border-foreground bg-highlight p-6 text-center">
+        <h3 className="font-display text-2xl uppercase mb-2">The PDFs did not load</h3>
+        <p className="text-muted-foreground max-w-md mx-auto mb-6">
+          Please try again, or email{" "}
+          <a className="underline" href="mailto:support@secretpdf.co">support@secretpdf.co</a> and we will help you find your PDF.
+        </p>
+        <button
+          type="button"
+          onClick={() => setAttempt((n) => n + 1)}
+          className="inline-flex items-center gap-2 h-12 px-6 bg-accent text-accent-foreground font-display uppercase tracking-wider border-2 border-foreground shadow-brutal"
+        >
+          <RefreshCcw className="h-4 w-4" /> Try again
+        </button>
       </div>
     );
   }

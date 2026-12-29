@@ -10,7 +10,7 @@ export const Hero = () => (
       <div className="relative z-10">
         <div className="inline-flex items-center gap-2 mb-6 px-3 py-1.5 border-2 border-foreground bg-highlight font-mono text-xs uppercase tracking-widest">
           <span className="h-2 w-2 bg-accent rounded-full animate-pulse" />
-          New drops every week
+          Instant PDF download
         </div>
 
         <h1 className="font-display text-4xl min-[400px]:text-5xl sm:text-6xl xl:text-7xl 2xl:text-8xl uppercase leading-[0.9] tracking-tight mb-6">
